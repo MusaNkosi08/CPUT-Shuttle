@@ -1,0 +1,32 @@
+{
+  "_comment": "PLACEHOLDER network. Stop order and minutes are estimates until HG Services / CPUT confirm them.",
+  "routes": [
+    {
+      "id": "route-a",
+      "name": "Route A: Bellville residences",
+      "description": "Bellville Campus, Student Junction, Belpark, Cape Suites",
+      "stops": [["bellville-campus", 0], ["student-junction", 5], ["belpark", 10], ["cape-suites", 15]]
+    },
+    {
+      "id": "route-b",
+      "name": "Route B: Intercampus",
+      "description": "Bellville Campus to District Six Campus",
+      "stops": [["bellville-campus", 0], ["district-six-campus", 35]]
+    },
+    {
+      "id": "route-c",
+      "name": "Route C: Wellington loop",
+      "description": "Wellington Campus loop (other loop stops still to be added)",
+      "stops": [["wellington-campus", 0]]
+    }
+  ],
+  "timetable": {
+    "_comment": "Weekday only. First departure 06:30, last 22:00 from the first stop. Peak every 20 min, off-peak every 40 min.",
+    "day_type": "weekday",
+    "first": "06:30",
+    "last": "22:00",
+    "peak": [["06:30", "09:00"], ["15:00", "18:00"]],
+    "peak_every_min": 20,
+    "offpeak_every_min": 40
+  }
+}
